@@ -26,5 +26,11 @@ class CaculatorServiceTest {
 
         assertThat(caculatorService.sub(2,0)).isEqualTo(2)
     }
-}
+
+    @Test
+    fun test_multiply_sucess() {
+
+        assertThat(caculatorService.multiply(2,0)).isEqualTo(0)
+    }
+
 }
