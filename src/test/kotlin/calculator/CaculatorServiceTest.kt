@@ -20,4 +20,11 @@ class CaculatorServiceTest {
 
         assertThat(caculatorService.add(2,0)).isEqualTo(2)
     }
+
+    @Test
+    fun test_minus_sucess() {
+
+        assertThat(caculatorService.sub(2,0)).isEqualTo(2)
+    }
+}
 }
